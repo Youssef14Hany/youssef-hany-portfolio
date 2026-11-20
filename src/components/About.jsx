@@ -1,6 +1,7 @@
 import React from 'react';
 import { Cpu, Sparkles, BookOpen, MapPin, Code2, GraduationCap, Calendar, CheckCircle2 } from 'lucide-react';
 import { personalData } from '../data/personal';
+import { getAssetUrl } from '../utils/assets';
 
 export default function About() {
   const iconMap = {
@@ -87,7 +88,7 @@ export default function About() {
                     }}
                   >
                     <img
-                      src="/youssef-hany.png"
+                      src={getAssetUrl(personalData.about.avatar || '/youssef-hany.png')}
                       alt="Youssef Hany Mohamed Hosny"
                       style={{
                         width: '100%',

@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { ExternalLink, Github, Sparkles, Images, X, ChevronLeft, ChevronRight, CheckCircle2, Info, Eye, Layers } from 'lucide-react';
 import { projectsData } from '../data/projects';
+import { getAssetUrl } from '../utils/assets';
 
 export default function Projects() {
   const [activeModalProject, setActiveModalProject] = useState(null);
@@ -286,7 +287,7 @@ export default function Projects() {
                   >
                     {project.hasInternalLivePreview ? (
                       <a
-                        href={project.liveUrl}
+                        href={getAssetUrl(project.liveUrl)}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="btn btn-primary"
@@ -503,7 +504,7 @@ export default function Projects() {
                         }}
                       >
                         <img
-                          src={project.mainImage}
+                          src={getAssetUrl(project.mainImage)}
                           alt={`${project.title} Screenshot Preview`}
                           style={{
                             width: '100%',
@@ -645,7 +646,7 @@ export default function Projects() {
                       }}
                     >
                       <img
-                        src={activeModalProject.screenshots[activeImageIndex].url}
+                        src={getAssetUrl(activeModalProject.screenshots[activeImageIndex].url)}
                         alt={activeModalProject.screenshots[activeImageIndex].title}
                         style={{
                           width: '100%',
@@ -754,7 +755,7 @@ export default function Projects() {
                             }}
                           >
                             <img
-                              src={s.url}
+                              src={getAssetUrl(s.url)}
                               alt={s.title}
                               style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                             />
@@ -801,7 +802,7 @@ export default function Projects() {
                 <div style={{ display: 'flex', gap: '0.75rem' }}>
                   {activeModalProject.liveUrl && (
                     <a
-                      href={activeModalProject.liveUrl}
+                      href={activeModalProject.hasInternalLivePreview ? getAssetUrl(activeModalProject.liveUrl) : activeModalProject.liveUrl}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="btn btn-primary btn-sm"

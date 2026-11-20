@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { GraduationCap, Briefcase, Award, Sparkles, Calendar, MapPin, CheckCircle, ExternalLink, ShieldCheck, X } from 'lucide-react';
 import { experienceData, timelineCategories } from '../data/experience';
+import { getAssetUrl } from '../utils/assets';
 
 export default function Experience() {
   const [activeCategory, setActiveCategory] = useState('all');
@@ -371,7 +372,7 @@ export default function Experience() {
               </div>
               <div style={{ padding: '1rem', backgroundColor: '#F8FAFC', textAlign: 'center' }}>
                 <img
-                  src={certModalImage}
+                  src={getAssetUrl(certModalImage)}
                   alt="Verified Certificate"
                   style={{ width: '100%', maxHeight: '600px', objectFit: 'contain', borderRadius: '8px' }}
                 />
