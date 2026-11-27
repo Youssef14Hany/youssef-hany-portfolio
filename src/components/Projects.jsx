@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { createPortal } from 'react-dom';
 import { ExternalLink, Github, Sparkles, Images, X, ChevronLeft, ChevronRight, CheckCircle2, Info, Eye, Layers } from 'lucide-react';
 import { projectsData } from '../data/projects';
 import { getAssetUrl } from '../utils/assets';
@@ -6,6 +7,14 @@ import { getAssetUrl } from '../utils/assets';
 export default function Projects() {
   const [activeModalProject, setActiveModalProject] = useState(null);
   const [activeImageIndex, setActiveImageIndex] = useState(0);
+
+  // Lock page scroll while the lightbox is open (it is rendered in <body> via a portal)
+  useEffect(() => {
+    if (!activeModalProject) return undefined;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => { document.body.style.overflow = prev; };
+  }, [activeModalProject]);
 
   const openGallery = (project, initialIndex = 0) => {
     setActiveModalProject(project);
@@ -561,7 +570,7 @@ export default function Projects() {
         </div>
 
         {/* Modal Screenshot Gallery Lightbox */}
-        {activeModalProject && (
+        {activeModalProject && createPortal(
           <div
             style={{
               position: 'fixed',
@@ -825,7 +834,8 @@ export default function Projects() {
                 </div>
               </div>
             </div>
-          </div>
+          </div>,
+          document.body
         )}
       </div>
     </section>

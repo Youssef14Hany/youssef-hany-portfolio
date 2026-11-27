@@ -1,4 +1,5 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
+import { createPortal } from 'react-dom';
 import { GraduationCap, Briefcase, Award, Sparkles, Calendar, MapPin, CheckCircle, ExternalLink, ShieldCheck, X } from 'lucide-react';
 import { experienceData, timelineCategories } from '../data/experience';
 import { getAssetUrl } from '../utils/assets';
@@ -6,6 +7,14 @@ import { getAssetUrl } from '../utils/assets';
 export default function Experience() {
   const [activeCategory, setActiveCategory] = useState('all');
   const [certModalImage, setCertModalImage] = useState(null);
+
+  // Lock page scroll while the lightbox is open (it is rendered in <body> via a portal)
+  useEffect(() => {
+    if (!certModalImage) return undefined;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => { document.body.style.overflow = prev; };
+  }, [certModalImage]);
 
   const getCategoryIcon = (category) => {
     const props = { size: 18, color: '#FFFFFF' };
@@ -320,7 +329,7 @@ export default function Experience() {
         </div>
 
         {/* Certificate Lightbox Modal */}
-        {certModalImage && (
+        {certModalImage && createPortal(
           <div
             style={{
               position: 'fixed',
@@ -378,7 +387,8 @@ export default function Experience() {
                 />
               </div>
             </div>
-          </div>
+          </div>,
+          document.body
         )}
       </div>
     </section>
