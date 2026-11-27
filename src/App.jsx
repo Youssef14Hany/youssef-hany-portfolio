@@ -26,7 +26,9 @@ export default function App() {
 
     const observerOptions = {
       root: null,
-      threshold: 0.1,
+      // threshold 0: a section taller than the screen (e.g. Projects on a phone) can never be
+      // 10% visible, which used to leave it invisible forever on mobile.
+      threshold: 0,
       rootMargin: '0px 0px -40px 0px',
     };
 
@@ -38,7 +40,18 @@ export default function App() {
       observer.observe(el);
     });
 
-    return () => observer.disconnect();
+    // safety net: never leave content hidden if the observer misses something
+    const fallback = setTimeout(() => {
+      document.querySelectorAll('.reveal-on-scroll:not(.is-visible)').forEach((el) => {
+        const r = el.getBoundingClientRect();
+        if (r.top < window.innerHeight) el.classList.add('is-visible');
+      });
+    }, 1500);
+
+    return () => {
+      clearTimeout(fallback);
+      observer.disconnect();
+    };
   }, []);
 
   return (
