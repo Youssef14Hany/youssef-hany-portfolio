@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JobFinder – My Applications</title>
+<meta name="description" content="Track the status of your job applications.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232563eb'/%3E%3Ctext x='50' y='66' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='800'%3EJF%3C/text%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('jf-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="apps">
+<nav class="navbar" aria-label="Main"><div class="nav-container">
+<a class="nav-logo" href="home.html">Job<span>Finder</span></a>
+<ul class="nav-menu" id="nav-menu">
+<li><a href="home.html" class="nav-link">Home</a></li>
+<li><a href="jobs.html" class="nav-link">Jobs</a></li>
+<li><a href="applications.html" class="nav-link active" aria-current="page">My Applications<span class="badge" id="app-badge" hidden>0</span></a></li>
+</ul>
+<button class="icon-btn" id="theme-btn" aria-label="Toggle dark mode">🌓</button>
+<button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="nav-menu"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
+</div></nav>
+<main>
+<div class="wrap">
+<div class="page-header"><h1>My Applications</h1><p>Track the status of every job you applied to</p></div>
+<div class="summary" id="summary"></div>
+<div class="tabs" id="status-tabs" role="group" aria-label="Filter by status"></div>
+<div id="applications-container" class="applications-grid"></div>
+</div>
+</main>
+<div id="toasts" aria-live="polite"></div>
+<footer>
+<div class="footer-content">
+<div class="footer-section"><h3>JobFinder</h3><p>A job board demo: browse, save and apply to jobs. Built with vanilla HTML, CSS &amp; JavaScript.</p></div>
+<div class="footer-section"><h4>Quick Links</h4><ul><li><a href="home.html">Home</a></li><li><a href="jobs.html">Browse Jobs</a></li><li><a href="applications.html">My Applications</a></li></ul></div>
+<div class="footer-section"><h4>Contact</h4><p><a href="mailto:youssefhany579@gmail.com">youssefhany579@gmail.com</a></p><p>Made by Youssef Hany</p></div>
+</div>
+<div class="footer-bottom">&copy; 2026 JobFinder. Demo project – listings are fictional.</div>
+</footer>
+<div id="job-details-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="modal-content"><button class="close" aria-label="Close">&times;</button><div id="job-details-content"></div></div></div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -65,7 +65,7 @@ export default function Projects() {
                   border: '1px solid var(--border-color)',
                   overflow: 'hidden',
                   display: 'grid',
-                  gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
+                  gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))',
                   gap: '2.5rem',
                   alignItems: 'center',
                 }}

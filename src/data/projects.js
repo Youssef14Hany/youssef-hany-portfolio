@@ -11,10 +11,11 @@ export const projectsData = [
     title: "HireHub",
     subtitle: "Collaborative Job Marketplace Platform",
     badge: "DEPI Team Project",
-    teamNote: "Collaborative DEPI React Project • Developed Home Page & Job Discovery Interface",
+    teamNote: "DEPI team of 6 • I built the Navbar/Footer/Layout & Home page; remaining pages completed in the standalone demo",
     description: "A collaborative job marketplace platform designed to connect students, fresh graduates, professionals, and employers. Developed as part of the Digital Egypt Pioneers Initiative (DEPI) React training program, featuring job discovery, multi-filter search, featured listings, and a responsive UI.",
     technologies: ["React.js", "JavaScript (ES6+)", "HTML5", "CSS3", "Component Architecture", "Team Collaboration"],
-    liveUrl: "https://github.com/YousefMohsen10/Depi-Project-HireHub",
+    liveUrl: "/projects/hirehub/",
+    hasInternalLivePreview: true,
     githubUrl: "https://github.com/YousefMohsen10/Depi-Project-HireHub/tree/Home-Page",
     featured: true,
     mainImage: "/projects/hirehub-main.png",
@@ -35,7 +36,8 @@ export const projectsData = [
       "Dynamic job categories and employment type filters (Full-time, Remote, Hybrid)",
       "Featured job cards with salary ranges, company logos, and quick apply",
       "Top hiring companies showcase and multi-step application workflow",
-      "Fully responsive interface optimized for mobile, tablet, and desktop screens"
+      "Fully responsive interface optimized for mobile, tablet, and desktop screens",
+      "Live demo runs with no backend: jobs list, job details with apply form, companies, post-a-job, demo login, saved jobs and applications"
     ]
   },
   {
@@ -43,10 +45,11 @@ export const projectsData = [
     title: "YORO Movies",
     subtitle: "Movie Discovery & Streaming Explorer",
     badge: "React Web App",
-    teamNote: "Independent React Application",
-    description: "A modern movie discovery and browsing application built with React. Features API-based movie data fetching, dynamic React components, genre filtering, real-time title search, and a persistent Favorites collection.",
+    teamNote: "React team project (with Omar Roshdy)",
+    description: "A modern movie discovery and browsing application built with React. Features dynamic React components, category filtering, sorting, real-time title search, a movie details dialog and a Favorites collection that persists after refresh.",
     technologies: ["React.js", "JavaScript (ES6+)", "REST APIs", "Modern CSS", "State Management", "Responsive UI"],
-    liveUrl: "https://github.com/Youssef14Hany",
+    liveUrl: "/projects/yoro-movies/",
+    hasInternalLivePreview: true,
     githubUrl: "https://github.com/Youssef14Hany",
     featured: true,
     mainImage: "/projects/yoro-movies-hero.png",
@@ -68,7 +71,7 @@ export const projectsData = [
       }
     ],
     features: [
-      "Browse curated movies dynamically loaded via API endpoints",
+      "Browse a curated 20-title catalogue with generated poster art",
       "Instant search by movie title with fluid component re-rendering",
       "Genre classification tags (Sci-Fi, Action, Musical, Thriller, Drama)",
       "Add and manage favorite movies with real-time UI state updates",
@@ -116,10 +119,11 @@ export const projectsData = [
     title: "Job Finder",
     subtitle: "Employment Opportunities Discovery Portal",
     badge: "Web Application",
-    teamNote: "Frontend Job Discovery Interface",
-    description: "A clean, modern job search portal designed to help users find relevant employment opportunities with personalized matches, quick multi-step application links, and organized career resources.",
-    technologies: ["JavaScript", "React", "HTML5", "CSS3", "UI/UX Architecture"],
-    liveUrl: "https://github.com/Youssef14Hany",
+    teamNote: "Independent project • vanilla JavaScript (no framework)",
+    description: "A clean, modern job search portal designed to help users find relevant employment opportunities with search and filters, saved jobs, a validated apply form, and an applications tracker with withdraw.",
+    technologies: ["JavaScript", "HTML5", "CSS3", "localStorage", "DOM Manipulation"],
+    liveUrl: "/projects/jobhunt/",
+    hasInternalLivePreview: true,
     githubUrl: "https://github.com/Youssef14Hany",
     featured: false,
     mainImage: "/projects/jobfinder-main.png",
@@ -134,7 +138,8 @@ export const projectsData = [
       "Clean hero section with fast exploration CTA",
       "Personalized job matching highlights tailored to user interests",
       "Dedicated sections for applications tracking and career resources",
-      "Lightweight, accessible UI designed for fast loading times"
+      "Working apply flow with validation, duplicate protection and status tabs",
+      "Dark mode, keyboard-accessible dialogs and a lightweight, zero-dependency build"
     ]
   },
   {

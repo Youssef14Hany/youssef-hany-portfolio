@@ -88,7 +88,7 @@ export default function Skills() {
           <span className="section-badge">Expertise & Capabilities</span>
           <h2 className="section-title">Technical Capabilities & Tooling</h2>
           <p className="section-subtitle">
-            A structured breakdown of core competencies, technologies, and workflow practices. All categories and skill items are fully editable placeholders.
+            A structured breakdown of core competencies, technologies, and workflow practices. Everything listed here is used in my projects or training.
           </p>
         </div>
 
@@ -151,7 +151,7 @@ export default function Skills() {
         <div
           style={{
             display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fit, minmax(340px, 1fr))',
+            gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 340px), 1fr))',
             gap: '2rem',
           }}
         >
@@ -223,7 +223,7 @@ export default function Skills() {
                 <div
                   style={{
                     display: 'grid',
-                    gridTemplateColumns: 'repeat(auto-fit, minmax(130px, 1fr))',
+                    gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 130px), 1fr))',
                     gap: '0.75rem',
                   }}
                 >
@@ -310,7 +310,7 @@ export default function Skills() {
                 }}
               >
                 <Check size={14} color="var(--primary-blue)" />
-                <span>Editable via src/data/skills.js</span>
+                <span>Used across my projects and training</span>
               </div>
             </div>
           ))}
