@@ -91,7 +91,7 @@ export const projectsData = [
     githubUrl: "https://github.com/Youssef14Hany",
     hasInternalLivePreview: true,
     featured: true,
-    mainImage: "/projects/university-schedule-preview.png",
+    mainImage: "/projects/university-schedule-1.png",
     customMockup: {
       title: "بوصلة الجداول",
       term: "الترم الأول — كل السنين، كل المواد، كل الكلاسات",
@@ -101,9 +101,19 @@ export const projectsData = [
     },
     screenshots: [
       {
-        url: "/projects/university-schedule.html",
-        title: "Interactive Schedule Web App",
-        caption: "Live web application featuring subject search, class group schedules, alternative timings, and Dark/Light mode."
+        url: "/projects/university-schedule-1.png",
+        title: "Home — Pick a Year",
+        caption: "Landing screen with two modes: search by subject or view a full class schedule, with year selection across all 4 academic years."
+      },
+      {
+        url: "/projects/university-schedule-2.png",
+        title: "Subject Search & Alternative Timings",
+        caption: "Choose year, subject, session type and day to see every available slot with instructor, group, and room."
+      },
+      {
+        url: "/projects/university-schedule-3.png",
+        title: "Class Schedule — Dark Mode",
+        caption: "Full class schedule picker shown in the built-in dark theme."
       }
     ],
     features: [
