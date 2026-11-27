@@ -81,8 +81,9 @@ export default function Projects() {
               >
                 {/* Project Details Column */}
                 <div
+                  className="project-text"
                   style={{
-                    order: isEven ? 2 : 1,
+                    '--o': isEven ? 2 : 1,
                     display: 'flex',
                     flexDirection: 'column',
                     justifyContent: 'center',
@@ -345,9 +346,11 @@ export default function Projects() {
 
                 {/* Screenshot Visual Preview Column */}
                 <div
+                  className="project-visual"
                   style={{
-                    order: isEven ? 1 : 2,
+                    '--o': isEven ? 1 : 2,
                     position: 'relative',
+                    minWidth: 0,
                   }}
                 >
                   <div
@@ -389,6 +392,7 @@ export default function Projects() {
                         <span style={{ width: '9px', height: '9px', borderRadius: '50%', backgroundColor: '#10B981' }} />
                       </div>
                       <div
+                        className="project-url"
                         style={{
                           fontSize: '0.71875rem',
                           fontFamily: 'var(--font-mono)',
@@ -402,6 +406,7 @@ export default function Projects() {
                         {project.id}.youssef-hany.dev
                       </div>
                       <span
+                        className="project-expand-hint"
                         style={{
                           fontSize: '0.6875rem',
                           color: 'var(--primary-blue)',

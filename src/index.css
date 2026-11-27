@@ -374,3 +374,20 @@ a:hover {
     transform: none !important;
   }
 }
+
+/* Project card ordering: on phones the preview always sits above the text;
+   on wide screens the layout alternates left/right. */
+.project-visual { order: 1; }
+.project-text { order: 2; }
+@media (min-width: 840px) {
+  .project-visual, .project-text { order: var(--o); }
+}
+.project-url {
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+@media (max-width: 480px) {
+  .project-expand-hint { display: none; }
+}
