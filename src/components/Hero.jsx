@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowDown, MessageSquare, Github, Linkedin, Mail, MapPin, Terminal, Sparkles, CheckCircle2, Code2, GraduationCap } from 'lucide-react';
+import { ArrowDown, MessageSquare, Github, Linkedin, Mail, MapPin, Terminal, Sparkles, CheckCircle2, Code2, GraduationCap, Download } from 'lucide-react';
 import { personalData } from '../data/personal';
 
 export default function Hero() {
@@ -241,6 +241,16 @@ export default function Hero() {
                 <MessageSquare size={18} color="var(--primary-blue)" />
                 <span>Let's Talk</span>
               </button>
+
+              <a
+                href="/resume.pdf"
+                download="Youssef-Hany-Resume.pdf"
+                className="btn btn-secondary btn-lg"
+                aria-label="Download Youssef Hany resume as PDF"
+              >
+                <Download size={18} color="var(--primary-blue)" />
+                <span>Download CV</span>
+              </a>
             </div>
 
             {/* Social Links & Trust Badges */}
