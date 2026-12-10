@@ -50,7 +50,7 @@ export const projectsData = [
     technologies: ["React.js", "JavaScript (ES6+)", "REST APIs", "Modern CSS", "State Management", "Responsive UI"],
     liveUrl: "/projects/yoro-movies/",
     hasInternalLivePreview: true,
-    githubUrl: "https://github.com/Youssef14Hany",
+    githubUrl: "https://github.com/Youssef14Hany/YORO-Movies",
     featured: true,
     mainImage: "/projects/yoro-movies-hero.png",
     screenshots: [
@@ -134,7 +134,7 @@ export const projectsData = [
     technologies: ["JavaScript", "HTML5", "CSS3", "localStorage", "DOM Manipulation"],
     liveUrl: "/projects/jobhunt/",
     hasInternalLivePreview: true,
-    githubUrl: "https://github.com/Youssef14Hany",
+    githubUrl: "https://github.com/Youssef14Hany/JobFinder",
     featured: false,
     mainImage: "/projects/jobfinder-main.png",
     screenshots: [
