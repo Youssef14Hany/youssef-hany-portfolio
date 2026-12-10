@@ -1,5 +1,6 @@
 import React from 'react';
-import { ArrowDown, MessageSquare, Github, Linkedin, Mail, MapPin, Terminal, Sparkles, CheckCircle2, Code2, GraduationCap } from 'lucide-react';
+import { ArrowDown, Download, MessageSquare, Github, Linkedin, Mail, MapPin, Terminal, Sparkles, CheckCircle2, Code2, GraduationCap } from 'lucide-react';
+import { getAssetUrl } from '../utils/assets';
 import { personalData } from '../data/personal';
 
 export default function Hero() {
@@ -241,6 +242,15 @@ export default function Hero() {
                 <MessageSquare size={18} color="var(--primary-blue)" />
                 <span>Let's Talk</span>
               </button>
+
+              <a
+                href={getAssetUrl('resume.pdf')}
+                download="Youssef_Hany_Resume.pdf"
+                className="btn btn-secondary btn-lg"
+              >
+                <Download size={18} color="var(--primary-blue)" />
+                <span>Download CV</span>
+              </a>
 
             </div>
 
