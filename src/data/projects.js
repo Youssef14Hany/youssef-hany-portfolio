@@ -17,7 +17,7 @@ export const projectsData = [
     liveUrl: "/projects/hirehub/",
     hasInternalLivePreview: true,
     liveLabel: "Open Landing Prototype",
-    githubUrl: "https://github.com/YousefMohsen10/Depi-Project-HireHub/tree/Home-Page",
+    githubUrl: "https://github.com/YousefMohsen10/Depi-Project-HireHub",
     featured: true,
     mainImage: "/projects/hirehub-main.png",
     screenshots: [
