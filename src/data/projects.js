@@ -11,11 +11,12 @@ export const projectsData = [
     title: "HireHub",
     subtitle: "Collaborative Job Marketplace Platform",
     badge: "DEPI Team Project",
-    teamNote: "DEPI team of 6 • I built the Navbar/Footer/Layout & Home page; remaining pages completed in the standalone demo",
-    description: "A collaborative job marketplace platform designed to connect students, fresh graduates, professionals, and employers. Developed as part of the Digital Egypt Pioneers Initiative (DEPI) React training program, featuring job discovery, multi-filter search, featured listings, and a responsive UI.",
+    teamNote: "DEPI team of 6 • I built the Navbar/Footer/Layout & Home page (Landing & Core UI)",
+    description: "A collaborative job marketplace platform designed to connect students, fresh graduates, professionals, and employers. Developed as part of the Digital Egypt Pioneers Initiative (DEPI) React training program, featuring job discovery, multi-filter search, featured listings, and a responsive UI. The live preview is a standalone prototype of the landing and core UI; the full team project (auth, candidate portal, admin dashboard) lives in the GitHub repository.",
     technologies: ["React.js", "JavaScript (ES6+)", "HTML5", "CSS3", "Component Architecture", "Team Collaboration"],
     liveUrl: "/projects/hirehub/",
     hasInternalLivePreview: true,
+    liveLabel: "Open Landing Prototype",
     githubUrl: "https://github.com/YousefMohsen10/Depi-Project-HireHub/tree/Home-Page",
     featured: true,
     mainImage: "/projects/hirehub-main.png",
@@ -37,7 +38,7 @@ export const projectsData = [
       "Featured job cards with salary ranges, company logos, and quick apply",
       "Top hiring companies showcase and multi-step application workflow",
       "Fully responsive interface optimized for mobile, tablet, and desktop screens",
-      "Live demo runs with no backend: jobs list, job details with apply form, companies, post-a-job, demo login, saved jobs and applications"
+      "Live preview is a standalone landing-page prototype with sample data, not the full team build"
     ]
   },
   {

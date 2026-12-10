@@ -302,7 +302,7 @@ export default function Projects() {
                         rel="noopener noreferrer"
                         className="btn btn-primary"
                       >
-                        <span>Open Live App</span>
+                        <span>{project.liveLabel || 'Open Live App'}</span>
                         <ExternalLink size={16} />
                       </a>
                     ) : (
@@ -821,7 +821,7 @@ export default function Projects() {
                       rel="noopener noreferrer"
                       className="btn btn-primary btn-sm"
                     >
-                      <span>Open Project Link</span>
+                      <span>{activeModalProject.liveLabel || 'Open Project Link'}</span>
                       <ExternalLink size={14} />
                     </a>
                   )}
